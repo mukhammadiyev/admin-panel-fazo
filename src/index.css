@@ -1,0 +1,53 @@
+@import url(https://fonts.googleapis.com/css2?family=Muli:wght@100;200;300;400;500;600;800;900&display=swap);
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Muli', sans-serif;
+}
+
+.text-red {
+	color: #f00;
+}
+
+.text-green {
+	color: #58ec8a;
+}
+
+.text-yellow {
+	color: #ffd97c;
+}
+
+.text-blue {
+	color: #677fea;
+}
+
+.text-low-blue {
+	color: #0833f4;
+}
+
+.bg-green{
+	background-color: #94fcb7;
+}
+
+.bg-blue {
+	background-color: #677fea !important;
+}
+.bg-yellow {
+	background-color: #fffaee;
+}
+
+.bg-red {
+	background-color: #feeef0;
+}
+
+.none{
+	display: none !important;
+}
+
+.flex{
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}

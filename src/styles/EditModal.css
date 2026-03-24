@@ -1,0 +1,48 @@
+.EditProductForm-backdrop {
+	width: 100%;
+	height: 100vh;
+	position: fixed;
+	background-color: rgba(0, 0, 0, 0.5);
+	top: 0;
+	left: 0;
+}
+
+.EditProductForm {
+	width: 450px;
+	height: max-content;
+	background-color: #fff;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin: 0px auto;
+	position: relative;
+	border-radius: 8px;
+	padding: 30px 20px;
+}
+
+.EditProductForm .close-icon {
+	width: 30px;
+	height: 30px;
+	position: absolute;
+	top: 10px;
+	right: 10px;
+	cursor: pointer;
+}
+
+.EditProductForm label span {
+	display: block;
+	margin-bottom: 5px;
+	font-size: 18px;
+}
+
+.EditProductForm label input{
+	border: 1px solid gray;
+	border-radius: 10px;
+	width: 100%;
+	margin-bottom: 3px;
+	display: block;
+	font-size: 18px;
+	padding: 5px 10px;
+}
+
+

@@ -1,0 +1,74 @@
+.dashboard {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	padding: 40px;
+	gap: 40px;
+}
+
+.dashboard .totals {
+	width: 100%;
+	gap: 20px;
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.total--card {
+	padding: 40px 25px;
+	background-color: #fff;
+	flex-grow: 1;
+	border: 1px solid #e2e8f0;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	height: 180px;
+	border-radius: 10px;
+	border-top: 5px solid #6e63c5;
+	transition: 0.5s;
+	cursor: pointer;
+}
+
+.total--card:hover {
+	margin-top: -5px;
+	box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+}
+
+.total--card .total--info {
+	width: 50%;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	flex: 1;
+}
+
+.total--info h2 {
+	font-size: 30px;
+}
+
+.total--info p {
+	color: #64748b;
+	font-size: 14px;
+	text-transform: uppercase;
+}
+
+.card--info {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	font-size: 14px;
+	color: #667eea;
+}
+
+.card--logo {
+	min-width: 60px;
+	height: 100%;
+	background-color: #667eea;
+	padding-top: 10%;
+	display: flex;
+	justify-content: center;
+}
+
+.card--logo svg {
+	width: 25px;
+	height: 25px;
+}

@@ -1,0 +1,137 @@
+.all--products {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	padding: 15px 25px;
+}
+
+.all--products h1 {
+	font-size: 30px;
+}
+
+.product--cards {
+	width: 100%;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 40px;
+}
+
+.card{
+	width: 250px;
+	height: 380px;
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-between;
+	border: 1px solid #cacaca;
+	border-radius: 5px;
+	padding-bottom: 20px;
+	background-color: #fff;
+}
+
+.discount_badge {
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	background-color: #ed3729;
+	position: absolute;
+	top: 15px;
+	right: 15px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #fff;
+	font-size: 15px;
+	font-weight: 400;
+	user-select: none;
+}
+
+.card .product_img {
+	width: 134px;
+	height: 134px;
+	margin-bottom: 10px;
+	object-fit: contain;
+	user-select: none;
+}
+
+.card .price {
+	font-family: var(--nunito);
+	font-weight: 400;
+	font-size: 13px;
+	line-height: 180%;
+	color: var(--main-gray);
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 11px;
+	padding: 4px 0;
+	margin-bottom: 10px;
+	user-select: none;
+}
+
+.old_price {
+	text-decoration: line-through;
+	font-size: 14px;
+}
+
+.price .new_price {
+	font-family: var(--gotham);
+	font-weight: 400;
+	font-size: 17px;
+	color: var(--main-red);
+	user-select: auto;
+}
+
+.card .price .new_price {
+	font-size: 18px;
+}
+
+.card .product_name {
+	max-width: 230px !important;
+	overflow-wrap: break-word;
+	font-family: var(--gotham);
+	font-weight: 700;
+	font-size: 15px;
+	line-height: 150%;
+	text-align: center;
+	height: 28px;
+	margin-bottom: 10px;
+}
+
+.card .product_name {
+	width: 85%;
+}
+
+.category-name{
+	margin: 7px 0 0 0;
+	user-select: none;
+}
+.category-name .category-badge{
+	color: #ed3729;
+	user-select: all;
+}
+
+.category-badge::selection{
+	background-color: #ed3729;
+	color: #fff;
+}
+
+.card .delete {
+	align-self: center;
+	border: none;
+	color: #fff;
+	background-color: #ed3729;
+	font-size: 18px;
+	padding: 5px 25px;
+	border-radius: 8px;
+	cursor: pointer;
+	user-select: none;
+}
+
+.card .delete
+
+.red {
+	color: #f00;
+}
